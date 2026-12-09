@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Philippines | Discover Paradise</title>
+
+    <!-- External CSS - Lesson 2 -->
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                Explore<span>Philippines.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li>
+                    <a href="#destinations">
+                        Destinations
+                    </a>
+                </li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =====================================
+         HERO SECTION
+    ====================================== -->
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="status">
+                Your Next Adventure Awaits
+            </span>
+            <p class="hero-greeting">
+                Welcome to Explore Philippines
+            </p>
+
+            <!-- Inline CSS - Lesson 2 -->
+
+            <h1 style="color: #FDE68A;">
+                Discover the Beauty
+                of the Philippines
+            </h1>
+            <h3>
+                Experience Paradise Like Never Before
+            </h3>
+            <p class="hero-description">
+                Explore breathtaking islands,
+                unforgettable adventures, rich culture,
+                and extraordinary destinations
+                across the Philippines.
+            </p>
+            <div class="hero-actions">
+                <a href="#destinations" class="btn">
+                    Explore Destinations
+                </a>
+                <a href="#contact"
+                   class="btn btn-outline">
+                    Plan Your Trip
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/island.avif"
+                 class="destination-image"
+                 alt="Beautiful tropical island">
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- =====================================
+             ABOUT US
+        ====================================== -->
+        <section id="about">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    DISCOVER MORE
+                </span>
+                <h2 class="section-title">
+                    About Us
+                </h2>
+                <p class="section-subtitle">
+                    Creating unforgettable travel experiences.
+                </p>
+            </div>
+            <div class="about-card">
+                <p class="description">
+                    Explore Philippines is a travel and
+                    tourism agency dedicated to promoting
+                    the natural beauty, cultural heritage,
+                    and exciting adventures found throughout
+                    the Philippine islands.
+                </p>
+                <p class="description">
+                    Our mission is to help travelers discover
+                    extraordinary destinations while promoting
+                    responsible tourism and supporting
+                    local communities.
+                </p>
+
+                <h3>Travel Essentials</h3>
+                <ul class="travel-essentials">
+                    <li>Valid identification documents</li>
+                    <li>Comfortable travel clothing</li>
+                    <li>Personal hygiene essentials</li>
+                    <li>Reusable water bottle</li>
+                    <li>Camera and travel accessories</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- =====================================
+             TRAVEL SERVICES - FLEXBOX
+        ====================================== -->
+
+        <section id="services">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    TRAVEL WITH CONFIDENCE
+                </span>
+                <h2 class="section-title">
+                    Our Travel Services
+                </h2>
+                <p class="section-subtitle">
+                    Everything you need for a memorable journey.
+                </p>
+            </div>
+
+            <div class="services-container">
+                <article class="service-card">
+                    <div class="service-icon tour-icon">
+                        &#127758;
+                    </div>
+                    <h3>Tour Packages</h3>
+                    <p>
+                        Discover exciting destinations
+                        through carefully planned and
+                        affordable travel packages.
+                    </p>
+                    <span class="service-label">
+                        Guided Tours
+                    </span>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon hotel-icon">
+                        &#127976;
+                    </div>
+                    <h3>Accommodation</h3>
+                    <p>
+                        Enjoy comfortable stays in
+                        selected hotels, resorts,
+                        and local accommodations.
+                    </p>
+                    <span class="service-label">
+                        Comfortable Stays
+                    </span>
+                </article>
+
+
+                <article class="service-card">
+                    <div class="service-icon support-icon">
+                        &#9992;
+                    </div>
+                    <h3>Travel Assistance</h3>
+                    <p>
+                        Receive reliable assistance
+                        with travel planning,
+                        transportation and itineraries.
+                    </p>
+                    <span class="service-label">
+                        Travel Support
+                    </span>
+                </article>
+            </div>
+        </section>
+
+        <!-- =====================================
+             DESTINATIONS - CSS GRID
+        ====================================== -->
+
+        <section id="destinations">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    FIND YOUR NEXT ADVENTURE
+                </span>
+                <h2 class="section-title">
+                    Popular Destinations
+                </h2>
+                <p class="section-subtitle">
+                    Discover some of the most beautiful
+                    places in the Philippines.
+                </p>
+            </div>
+
+            <div class="destination-grid">
+                <!-- Destination 1 -->
+                <article class="destination-card">
+                    <span class="badge">
+                        Best Seller
+                    </span>
+                    <img src="images/cauayanpalawan.avif"
+                         alt="Palawan island destination">
+                    <div class="destination-content">
+                        <span class="destination-category">
+                            ISLAND PARADISE
+                        </span>
+
+                        <h3>Palawan</h3>
+                        <p>
+                            Discover crystal-clear waters,
+                            limestone cliffs, hidden lagoons
+                            and breathtaking island scenery.
+                        </p>
+                        <p class="price">
+                            From &#8369;8,500
+                        </p>
+
+                        <a href="images/cauayanpalawan.avif"
+                           class="destination-link"
+                           target="_blank"
+                           rel="noopener">
+
+                            Explore More &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Destination 2 -->
+
+                <article class="destination-card">
+                    <img src="images/bohol.avif"
+                         alt="Chocolate Hills in Bohol">
+
+                    <div class="destination-content">
+                        <span class="destination-category">
+                            NATURAL WONDERS
+                        </span>
+                        <h3>Bohol</h3>
+                        <p>
+                            Visit the famous Chocolate Hills,
+                            discover beautiful beaches,
+                            and experience local culture.
+                        </p>
+                        <p class="price">
+                            From &#8369;6,500
+                        </p>
+                        <a href="images/bohol.avif"
+                           class="destination-link"
+                           target="_blank"
+                           rel="noopener">
+
+                            Explore More &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Destination 3 -->
+                <article class="destination-card">
+                    <img src="images/siargao.avif"
+                         alt="Tropical beach in Siargao">
+
+                    <div class="destination-content">
+                        <span class="destination-category">
+                            TROPICAL ADVENTURES
+                        </span>
+                        <h3>Siargao</h3>
+                        <p>
+                            Experience world-famous surfing,
+                            coconut-lined roads, beautiful
+                            lagoons and relaxing island life.
+                        </p>
+                        <p class="price">
+                            From &#8369;9,500
+                        </p>
+                        <a href="images/siargao.avif"
+                           class="destination-link"
+                           target="_blank"
+                           rel="noopener">
+
+                            Explore More &rarr;
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =====================================
+             TRAVEL PACKAGES - TABLE
+        ====================================== -->
+
+        <section id="packages">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    AFFORDABLE ADVENTURES
+                </span>
+                <h2 class="section-title">
+                    Travel Packages
+                </h2>
+                <p class="section-subtitle">
+                    Choose the package that suits your adventure.
+                </p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="package-table">
+                    <thead>
+                        <tr>
+                            <th>Destination</th>
+                            <th>Duration</th>
+                            <th>Price</th>
+                            <th>Availability</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Palawan</td>
+                            <td>3 Days / 2 Nights</td>
+                            <td>&#8369;8,500</td>
+                            <td>
+                                <span class="available">
+                                    Available
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Bohol</td>
+                            <td>3 Days / 2 Nights</td>
+                            <td>&#8369;6,500</td>
+                            <td>
+                                <span class="available">
+                                    Available
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Siargao</td>
+                            <td>4 Days / 3 Nights</td>
+                            <td>&#8369;9,500</td>
+                            <td>
+                                <span class="limited">
+                                    Limited Slots
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- =====================================
+             CONTACT SECTION
+        ====================================== -->
+
+        <section id="contact">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    LET'S PLAN YOUR JOURNEY
+                </span>
+                <h2 class="section-title">
+                    Contact Us
+                </h2>
+                <p class="section-subtitle">
+                    Your next adventure starts here.
+                </p>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">
+                        Full Name
+                    </label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your full name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">
+                        Email Address
+                    </label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">
+                        Travel Inquiry
+                    </label>
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Tell us about your travel plans"
+                              required></textarea>
+                </div>
+
+                <button type="button" class="btn">
+                    Send Inquiry
+                </button>
+
+                <p class="form-note">
+                    This inquiry form is for classroom
+                    demonstration purposes only.
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer id="footer">
+        <h3>Explore Philippines.</h3>
+        <p>
+            Discover. Explore. Experience.
+        </p>
+        <p>
+            Promoting Philippine Tourism
+            and Responsible Travel.
+        </p>
+        <p>
+            &copy; 2026 Explore Philippines.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <!-- =====================================
+         FIXED BACK-TO-TOP BUTTON
+    ====================================== -->
+
+    <a href="#top"
+       class="back-to-top"
+       aria-label="Back to top"
+       title="Back to top">
+
+        &uarr;
+
+    </a>
+</body>
+</html>
+
